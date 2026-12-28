@@ -16,3 +16,14 @@ Real-time search UI simulation
 
 Tech Stack (HTML5/ TailwindCSS /JavaScript (Vanilla JS))
 Font Awesome (icons)
+
+## Change the styles
+
+`styles/tailwind.css` is generated, so do not edit it by hand. After you use a new Tailwind class in the HTML or JavaScript, rebuild it with [Node.js](https://nodejs.org) 20 or later:
+
+```bash
+npm install
+npm run build:css
+```
+
+A check on GitHub fails when the committed file does not match the source.
